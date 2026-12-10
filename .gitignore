@@ -1,0 +1,22 @@
+# Launcher backups: personal data, never commit
+*.shed
+*.lawnchairbackup
+*.lcbkp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
